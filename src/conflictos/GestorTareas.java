@@ -14,6 +14,9 @@ public class GestorTareas {
 
 
     public static void main(String[] args) {
+    		System.out.println(obtenerEstado(0));
         System.out.println(obtenerEstado(5));
+        System.out.println(obtenerEstado(10));
+        System.out.println(obtenerEstado(15));
     }
 }
